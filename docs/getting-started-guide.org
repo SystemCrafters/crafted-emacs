@@ -292,7 +292,7 @@ all packages specified in
 Finally, uninstall these packages using either:
 
 - The command =M-x package-delete=
-- Or the =pakage.el= UI (to open the UI type =M-x list-packages=)
+- Or the =package.el= UI (to open the UI type =M-x list-packages=)
 
 **** Deleting Specific Packages Installed by a Crafted Emacs Module
 
@@ -301,7 +301,7 @@ specific ones.  Rather than modifying the original module files, you can create
 a customized copy as follows
 
 1. Copy the module file from =crafted-emacs-home/modules/= to your =user-emacs-directory/custom-modules/= directory
-2. Edit the copy to remove unwanted ~add-to-list~ expressions  
+2. Edit the copy to remove unwanted ~add-to-list~ expressions
 3. Uninstall the excluded packages using =M-x package-delete=
 
 Emacs will load your custom copy of the module first, because the =custom-modules=

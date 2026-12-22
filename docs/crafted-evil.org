@@ -108,7 +108,7 @@ the experience.
 - ~vertico~ - keybindings
 
   If ~vertico~ is installed and loaded, (e.g. by ~crafted-completion-config~),
-  evil bindings for it are proably handled by ~evil-collection~ (see above). If
+  evil bindings for it are probably handled by ~evil-collection~ (see above). If
   the latter is /not/ installed, this module provides three keybindings:
 
   | =C-j= | ~vertico-next~         |
@@ -121,7 +121,7 @@ the experience.
   #+begin_src emacs-lisp
     (keymap-set vertico-map "C-j" 'vertico-next)
   #+end_src
-  
+
 -----
 # Local Variables:
 # fill-column: 80

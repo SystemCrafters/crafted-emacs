@@ -309,7 +309,7 @@ Calls `crafted-startup--display-startup-screen' with
 If CONCISE is non-nil, display a concise version of the splash
 screen in another window.  This function can be bound to
 `initial-buffer-choice' which will run this function when Emacs
-starts.  See the variable documenation for
+starts.  See the variable documentation for
 `initial-buffer-choice' for more information."
   (message "Loading Crafted Startup Screen")
   (let ((splash-buffer (get-buffer-create "*Crafted Emacs*")))
