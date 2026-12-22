@@ -90,7 +90,7 @@ Run this in the `before-init-hook'"
     (message "crafted-package-config: checking package archives")
     (cond ((seq-empty-p package-archive-contents)
            (progn
-             (message "crafted-package-config: package archives empty, initalizing")
+             (message "crafted-package-config: package archives empty, initializing")
              (package-refresh-contents)))
           ((crafted-package-archives-stale-p)
            (progn

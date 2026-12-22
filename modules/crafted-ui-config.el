@@ -80,7 +80,7 @@ Used as hook for modes which should display line numbers."
 (defun crafted-ui--disable-line-numbers-mode ()
   "Turn off line numbers mode.
 
-Used as hook for modes which should not display line numebrs."
+Used as hook for modes which should not display line numbers."
   (display-line-numbers-mode -1))
 
 (defun crafted-ui--update-line-numbers-display ()

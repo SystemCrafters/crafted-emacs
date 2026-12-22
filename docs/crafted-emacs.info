@@ -2198,7 +2198,7 @@ enhance the experience.
    • ‘vertico’ - keybindings
 
      If ‘vertico’ is installed and loaded, (e.g.  by
-     ‘crafted-completion-config’), evil bindings for it are proably
+     ‘crafted-completion-config’), evil bindings for it are probably
      handled by ‘evil-collection’ (see above).  If the latter is _not_
      installed, this module provides three keybindings:
 
@@ -2479,7 +2479,7 @@ development using various Lisp and Scheme variants.
      ‘geiser’.
 
      Geiser provides a modular package for the Scheme family of
-     languages including Racket.  There are several modules availble for
+     languages including Racket.  There are several modules available for
      Geiser.  When visiting a scheme file, use ‘M-x run-geiser’ to start
      a REPL.
 

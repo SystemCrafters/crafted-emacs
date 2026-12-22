@@ -77,7 +77,7 @@ and don't prompt for confirmation."
 ;;;; Functions
 
 (defun crafted-updates-status-message ()
-  "Status message indicating availble updates or not."
+  "Status message indicating available updates or not."
   (let ((commit-count (crafted-updates--get-new-commit-count)))
     (cond ((> commit-count 0) "Crafted Emacs updates are available!")
           ((= commit-count 0) "Crafted Emacs is up to date!")

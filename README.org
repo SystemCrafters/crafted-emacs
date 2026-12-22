@@ -148,9 +148,9 @@ have packages installed, look for modules ending with ~*-packages.el~, if you
 only want the configuration, then the modules ending with ~*-config.el~ will be
 what you want.
 
-For a more detailed explanation, and examples of futher configuration options, see 
+For a more detailed explanation, and examples of further configuration options, see
 the [[file:docs/getting-started-guide.org][Getting Started Guide]]. There are also
-examples in the ~crafted-emacs/examples~ folder. 
+examples in the ~crafted-emacs/examples~ folder.
 
 * Contributing
 :PROPERTIES:
@@ -194,11 +194,11 @@ community!
 
    We welcome your questions and ideas, please open an issue if you have one!
 
-   Pease keep in mind, we only support released versions of Emacs.  Development
+   Please keep in mind, we only support released versions of Emacs.  Development
    versions of Emacs may have incompatibilities, defects or incomplete features.
    Trying to support development versions of Emacs is like shooting at a moving
    target; not impossible, but a lot more difficult than may be expected.
-   Applying changes to Crafted Emacs to accomodate development versions of Emacs
+   Applying changes to Crafted Emacs to accommodate development versions of Emacs
    may break things for those who use a released version.
 
    + If you feel there is a defect with what we provide, please
@@ -321,7 +321,7 @@ community!
 
    [[https://github.com/SystemCrafters/crafted-emacs/issues?q=is%3Aissue%20tree-sitter][Here]] is a list of issues people have run into using tree-sitter.
 
-   
+
 * License
 :PROPERTIES:
 :custom_id: license

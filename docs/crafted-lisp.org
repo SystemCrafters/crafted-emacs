@@ -91,7 +91,7 @@ You may lint the buffer on a per-use basis by invoking the commands:
 The Scheme and Racket configuration is entirely based around ~geiser~.
 
 Geiser provides a modular package for the Scheme family of languages
-including Racket. There are several modules availble for Geiser.
+including Racket. There are several modules available for Geiser.
 When visiting a scheme file, use =M-x run-geiser= to start a REPL.
 
 If you have installed multiple scheme implementations, you may wish
